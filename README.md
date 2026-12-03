@@ -2,7 +2,11 @@
 
 *A Power BI sales review that walks a Board from the group total down to the region, the city and back to three decisions.*
 
-![Overview page](captures/01_overview.png)
+**One case, end to end.** Japan's revenue rose 3.7% in FY2018 while units fell 2.5%. One prefecture carries more than its share: Fukushima made 30% of Japan's revenue growth from 23% of its revenue, and inside it three municipalities (Shirakawa, Date and Fukushima City) make 92% of the prefecture's revenue. The Japan page selects Fukushima; its focus page breaks it down by municipality.
+
+![Japan page with Fukushima selected: revenue by prefecture, the volume, mix and price bridge, and the seasonal peak](captures/03_japan.png)
+
+![Fukushima focus page: revenue and growth by municipality](captures/03b_fukushima.png)
 
 **Question.** Blue Corporation sells in the United States, Japan, Germany and Canada. Where did FY2018 growth come from, which regions explain it, and what should the Board approve for FY2019?
 
@@ -32,9 +36,7 @@ All figures in USD, FY2018 against FY2017, computed by the report's own measures
 - **The budget asks for more than the trend.** The statistical baseline gives $350.5M for FY2019 (+4.2%); the sales budget is $356.2M (+5.9%). The $5.7M gap depends on commercial execution, and the Board page splits it into three decisions (US, Japan, Germany) and Canada, which keeps its course.
 - **The forecast beats a seasonal-naive benchmark in all four countries** on the 2018 test year, with an average monthly error of 7% to 10% depending on the country.
 
-![Japan page: revenue by prefecture, the volume, mix and price bridge, and the seasonal peak](captures/03_japan.png)
-
-![Fukushima focus page: revenue and growth by municipality](captures/03b_fukushima.png)
+![Overview page: group growth by country and the volume, mix and price bridge](captures/01_overview.png)
 
 ![Board page: three decisions with their uplift, evidence, main risk and KPI](captures/07_board.png)
 
